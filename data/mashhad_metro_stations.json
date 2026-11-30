@@ -1,0 +1,256 @@
+{
+  "stations": [
+    {
+      "name": "وکیل‌آباد",
+      "latitude": 36.3385,
+      "longitude": 59.4578,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "کوهستان پارک",
+      "latitude": 36.3364,
+      "longitude": 59.4675,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "نمایشگاه",
+      "latitude": 36.3338,
+      "longitude": 59.4795,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "اقبال لاهوری",
+      "latitude": 36.3309,
+      "longitude": 59.4908,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "صیاد شیرازی",
+      "latitude": 36.3278,
+      "longitude": 59.5032,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "صدف",
+      "latitude": 36.3248,
+      "longitude": 59.5152,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "هفت تیر",
+      "latitude": 36.322,
+      "longitude": 59.5265,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "دانش آموز",
+      "latitude": 36.3193,
+      "longitude": 59.5372,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "سید رضی",
+      "latitude": 36.3168,
+      "longitude": 59.5468,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "کوثر",
+      "latitude": 36.3141,
+      "longitude": 59.5572,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "پارک ملت",
+      "latitude": 36.3112,
+      "longitude": 59.5681,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "آزادی",
+      "latitude": 36.3081,
+      "longitude": 59.5742,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "خیام",
+      "latitude": 36.3005,
+      "longitude": 59.5798,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "فلسطین",
+      "latitude": 36.2942,
+      "longitude": 59.5844,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "طالقانی",
+      "latitude": 36.2889,
+      "longitude": 59.5888,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "قائم",
+      "latitude": 36.2845,
+      "longitude": 59.5932,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "شریعتی",
+      "latitude": 36.2812,
+      "longitude": 59.599,
+      "line": "خط 1 و خط 2",
+      "isInterchange": true
+    },
+    {
+      "name": "امام خمینی",
+      "latitude": 36.2775,
+      "longitude": 59.6062,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "بسیج",
+      "latitude": 36.2741,
+      "longitude": 59.6138,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "هفده شهریور",
+      "latitude": 36.2692,
+      "longitude": 59.6225,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "پروین اعتصامی",
+      "latitude": 36.2638,
+      "longitude": 59.631,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "غدیر",
+      "latitude": 36.2582,
+      "longitude": 59.6395,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "بوستان ریحانه",
+      "latitude": 36.2485,
+      "longitude": 59.654,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "فرودگاه شهید هاشمی‌نژاد",
+      "latitude": 36.2352,
+      "longitude": 59.6448,
+      "line": "خط 1",
+      "isInterchange": false
+    },
+    {
+      "name": "طبرسی",
+      "latitude": 36.3452,
+      "longitude": 59.6485,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "ولایت",
+      "latitude": 36.3368,
+      "longitude": 59.6458,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "فجر",
+      "latitude": 36.3265,
+      "longitude": 59.6432,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "نبوت",
+      "latitude": 36.3145,
+      "longitude": 59.6405,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "شهید مفتح",
+      "latitude": 36.3018,
+      "longitude": 59.6378,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "راه‌آهن",
+      "latitude": 36.3065,
+      "longitude": 59.6172,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "شهدا",
+      "latitude": 36.2948,
+      "longitude": 59.6075,
+      "line": "خط 2",
+      "isInterchange": true
+    },
+    {
+      "name": "سعدی",
+      "latitude": 36.2882,
+      "longitude": 59.6032,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "الندشت",
+      "latitude": 36.2788,
+      "longitude": 59.5895,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "کوهسنگی",
+      "latitude": 36.2762,
+      "longitude": 59.5785,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "شهید کاوه",
+      "latitude": 36.2912,
+      "longitude": 59.5945,
+      "line": "خط 2",
+      "isInterchange": false
+    },
+    {
+      "name": "شهید رئیسی (سلامت)",
+      "latitude": 36.3039,
+      "longitude": 59.5997,
+      "line": "خط 2",
+      "isInterchange": false
+    }
+  ]
+}
