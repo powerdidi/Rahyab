@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}ره‌یاب مشهد | مسیریاب حمل‌ونقل عمومی{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet.css') }}">
+{% endblock %}
+
+{% block data %}
+window.RA_DATA.notices = {{ notices | tojson }};
+window.RA_DATA.page = "home";
+{% endblock %}
+
+{% block content %}
+<div class="page">
+  <header class="h-head">
+    <div class="brand">
+      <h1>ره‌یاب مشهد</h1>
+      <p>سفر هوشمند با حمل‌ونقل عمومی</p>
+    </div>
+    <div class="time-box">
+      <span id="clock">--:--</span>
+      <span id="date">-</span>
+    </div>
+  </header>
+
+  <div class="ticker">
+    <i data-lucide="megaphone"></i>
+    <span id="tick" class="tk-anim">{{ notices[0] if notices else '' }}</span>
+  </div>
+
+  <div class="pick" style="position:relative">
+    <div class="pf-row">
+      <label class="pf pf-field ph">
+        <i data-lucide="map-pin"></i>
+        <input class="pf-input" id="hFrom" data-key="from" placeholder="نام یا کد ایستگاه مبدا…" autocomplete="off">
+      </label>
+      <button class="loc-tg on" type="button" data-loc="from" title="انتخاب مبدا از روی نقشه"><i data-lucide="locate-fixed"></i></button>
+    </div>
+    <div class="pf-mid"></div>
+    <div class="pf-row">
+      <label class="pf pf-field ph">
+        <i data-lucide="map-pin"></i>
+        <input class="pf-input" id="hTo" data-key="to" placeholder="نام یا کد ایستگاه مقصد…" autocomplete="off">
+      </label>
+      <button class="loc-tg on" type="button" data-loc="to" title="انتخاب مقصد از روی نقشه"><i data-lucide="locate-fixed"></i></button>
+    </div>
+  </div>
+  <div id="hList"></div>
+
+  <button class="cta" id="hPlan" style="margin-bottom:22px" disabled><i data-lucide="route"></i> مسیریابی هوشمند</button>
+
+  <div class="modes sm">
+    <button class="mt" data-m="map" type="button"><i data-lucide="map"></i>ایستگاه</button>
+    <button class="mt" data-m="charge" type="button"><i data-lucide="credit-card"></i>نقاط شارژ</button>
+    <button class="mt" data-m="scan" type="button"><i data-lucide="scan-line"></i>اسکن</button>
+    <button class="mt" data-m="loc" type="button"><i data-lucide="locate-fixed"></i>موقعیت</button>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/leaflet.js') }}"></script>
+{% endblock %}
